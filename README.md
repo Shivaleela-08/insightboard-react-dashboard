@@ -1,23 +1,34 @@
-# InsightBoard — React UI Portfolio Project
+# InsightBoard — Responsive React Analytics Dashboard
 
-A responsive analytics/dashboard UI built to demonstrate frontend skills relevant to UI developer internships.
+A modern, responsive analytics dashboard built with React, HTML, and CSS to demonstrate practical UI development skills.
 
-## Highlights
-- Responsive layout for desktop, tablet and mobile
-- Reusable React components and state-driven interactions
-- Semantic navigation and accessible form controls
-- CSS-only responsive behavior and visual data presentation
-- Lucide icon system
+## ✨ Features
+
+- Responsive desktop, tablet, and mobile layouts
+- Reusable React UI components
+- Interactive dashboard controls
+- Analytics cards and data visualization
+- Accessible navigation and form elements
 - Clean dashboard information hierarchy
+- Mobile-friendly sidebar navigation
 
-## Run locally
+## 🛠️ Tech Stack
+
+- React
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- Lucide React
+- Git & GitHub
+
+## 📱 Responsive Design
+
+The interface adapts to different screen sizes, providing a consistent experience across desktop, tablet, and mobile devices.
+
+## 🚀 Run Locally
+
+Clone the repository:
 
 ```bash
-npm install
-npm run dev
-```
-
-Then open the local Vite URL shown in the terminal.
-
-## Resume bullet
-Built a responsive React analytics dashboard with reusable UI components, responsive CSS, interactive controls, and accessible navigation.
+git clone https://github.com/Shivaleela-08/insightboard-react-dashboard.git
